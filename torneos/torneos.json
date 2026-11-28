@@ -58,7 +58,8 @@
       "plantilla": 20,
       "premios": [4000, 2000],
       "bonus": "Teromeamn",
-      "participantes": [11, 14, 9]
+      "participantes": [11, 14, 9],
+      "banner": "imagenes/aurora_cup.png"
     },
     {
       "nombre": "Pampas Grand Prix",
@@ -73,7 +74,8 @@
       "plantilla": 17,
       "premios": [5000, 2500],
       "bonus": "Manseitan",
-      "participantes": [13, 16, 11]
+      "participantes": [13, 16, 11],
+      "banner": "imagenes/summit_cup.png"
     },
     {
       "nombre": "Mate Cup",
@@ -88,14 +90,16 @@
       "plantilla": 25,
       "premios": [3000, 2000, 1000],
       "bonus": "Nageel",
-      "participantes": [18, 21, 24]
+      "participantes": [18, 21, 24],
+      "banner": "imagenes/storm_tourney.png"
     },
     {
       "nombre": "Blossom Cup",
       "plantilla": 33,
       "premios": [3500, 1750],
       "bonus": "Shoes",
-      "participantes": [19, 22, 25]
+      "participantes": [19, 22, 25],
+      "banner": "imagenes/blossom_cup.png"
     },
     {
       "nombre": "Harbor Cup",
@@ -130,11 +134,12 @@
       "banner": "imagenes/snowstorm_tourney.png"
     },
     {
-      "nombre": "Coral Tree Cup",
+      "nombre": "Ceibo Cup",
       "plantilla": 42,
+      "banner": "imagenes/ceibo_cup.png",
       "premios": [3000, 1500],
       "bonus": "Troron",
-      "participantes": [29, 32, 35]
+      "participantes": [27, 31, 33]
     },
     {
       "nombre": "Lagoon Cup",
@@ -165,7 +170,8 @@
       "plantilla": 54,
       "premios": [1500, 750, 400],
       "bonus": "Apple Cake",
-      "participantes": [38, 41, 44]
+      "participantes": [38, 41, 44],
+      "banner": "imagenes/whirlwind_tourney_2.png"
     },
     {
       "nombre": "Reed Cup",
@@ -180,14 +186,16 @@
       "plantilla": 58,
       "premios": [1800, 900, 450],
       "bonus": "Crab's Claw",
-      "participantes": [40, 43, 38]
+      "participantes": [40, 43, 38],
+      "banner": "imagenes/creek_cup.png"
     },
     {
       "nombre": "Hailstorm Tourney",
       "plantilla": 57,
       "premios": [1500, 750, 400],
       "bonus": "Mint Leaf",
-      "participantes": [41, 44, 39]
+      "participantes": [41, 44, 39],
+      "banner": "imagenes/hailstorm_tourney.png"
     },
     {
       "nombre": "Pichon Cup",
@@ -202,21 +210,24 @@
       "plantilla": 65,
       "premios": [800, 400, 200],
       "bonus": "Sweet Jellies",
-      "participantes": [46, 48, 50]
+      "participantes": [46, 48, 50],
+      "banner": "imagenes/sprout_tourney.png"
     },
     {
       "nombre": "Seedling Cup",
       "plantilla": 62,
       "premios": [900, 450, 225],
       "bonus": "Mango",
-      "participantes": [45, 48, 50]
+      "participantes": [45, 48, 50],
+      "banner": "imagenes/seedling_cup.png"
     },
     {
       "nombre": "Tadpole Cup",
       "plantilla": 66,
       "premios": [1000, 500, 250],
       "bonus": "Sour Jellies",
-      "participantes": [46, 47, 49]
+      "participantes": [46, 47, 49],
+      "banner": "imagenes/tadpole_cup.png"
     },
     {
       "nombre": "Spark Tourney",
