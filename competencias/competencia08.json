@@ -1,0 +1,39 @@
+{
+  "nombre": "Torneo Oficial Rank E 1005",
+  "grabacion": 1,
+  "entrenador": "Kokemon",
+  "rango": "E",
+  "reglas": "Rango igual a E\nEdad dentro del tope oficial del rango E de su especie\nNo haber ganado antes esta competencia",
+  "participantes": [
+    {
+      "boveda": "Carucha_Arrowhead-Ape"
+    },
+    {
+      "boveda": "Manaos_Zuum-Jell"
+    },
+    {
+      "boveda": "Deed_Tiger-Pixie"
+    },
+    {
+      "boveda": "Nagazakiii_Naga-Suezo"
+    },
+    {
+      "boveda": "Florero_Plant-Gali"
+    },
+    {
+      "boveda": "Hermoso_Zuum-Plant"
+    },
+    {
+      "boveda": "Ojo_Suezo-Plant"
+    },
+    {
+      "boveda": "Scary_Naga-Naga"
+    },
+    {
+      "boveda": "Vivaldi_Zuum-Arrowhead"
+    },
+    {
+      "boveda": "Gordito_Kato-Suezo"
+    }
+  ]
+}

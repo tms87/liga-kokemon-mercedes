@@ -62,6 +62,7 @@
   "instancias": [
     {
       "anio": 1005,
+      "ranura": 8,
       "estado": "inscripcion",
       "participantes": [
         {
