@@ -1,0 +1,133 @@
+{
+  "formato": 1,
+  "nombre": "Torneo Oficial Rank E",
+  "rango": "E",
+  "requisitos": [
+    {
+      "tipo": "rango",
+      "op": "=",
+      "rango": "E"
+    },
+    {
+      "tipo": "edadOficial"
+    },
+    {
+      "tipo": "noCampeon"
+    }
+  ],
+  "exportadoDelAnio": true,
+  "maxParticipantes": 20,
+  "etapas": [
+    {
+      "tipo": "grupos",
+      "vueltas": 1,
+      "grupos": 2,
+      "rondas": 0,
+      "clasifican": 1,
+      "cuadro": 16,
+      "puntosVictoria": 3,
+      "puntosEmpate": 2,
+      "puntosDerrota": 1,
+      "puntosVictoriaKo": 4,
+      "puntosDerrotaKo": 0,
+      "orden": {
+        "tipo": "entrenador",
+        "descendente": true
+      },
+      "PorPuntos": true
+    },
+    {
+      "tipo": "eliminatoria",
+      "vueltas": 1,
+      "grupos": 2,
+      "rondas": 0,
+      "clasifican": 1,
+      "cuadro": 16,
+      "puntosVictoria": 3,
+      "puntosEmpate": 1,
+      "puntosDerrota": 0,
+      "puntosVictoriaKo": 3,
+      "puntosDerrotaKo": 0,
+      "orden": {
+        "tipo": "clasificacion",
+        "descendente": true
+      },
+      "PorPuntos": false
+    }
+  ],
+  "puntos": {
+    "campeon": 2,
+    "subcampeon": 1
+  },
+  "instancias": [
+    {
+      "anio": 1005,
+      "estado": "inscripcion",
+      "participantes": [
+        {
+          "boveda": "Carucha_Arrowhead-Ape",
+          "nombre": "Carucha",
+          "entrenador": "Giovanna",
+          "raza": "Arrowhead/Ape"
+        },
+        {
+          "boveda": "Manaos_Zuum-Jell",
+          "nombre": "Manaos",
+          "entrenador": "Gareth",
+          "raza": "Zuum/Jell"
+        },
+        {
+          "boveda": "Deed_Tiger-Pixie",
+          "nombre": "Deed",
+          "entrenador": "Gareth",
+          "raza": "Tiger/Pixie"
+        },
+        {
+          "boveda": "Nagazakiii_Naga-Suezo",
+          "nombre": "Nagazakiii",
+          "entrenador": "Pubee",
+          "raza": "Naga/Suezo"
+        },
+        {
+          "boveda": "Florero_Plant-Gali",
+          "nombre": "Florero",
+          "entrenador": "Pubee",
+          "raza": "Plant/Gali"
+        },
+        {
+          "boveda": "Hermoso_Zuum-Plant",
+          "nombre": "Hermoso",
+          "entrenador": "Gero",
+          "raza": "Zuum/Plant"
+        },
+        {
+          "boveda": "Ojo_Suezo-Plant",
+          "nombre": "Ojo",
+          "entrenador": "Gero",
+          "raza": "Suezo/Plant"
+        },
+        {
+          "boveda": "Scary_Naga-Naga",
+          "nombre": "Scary",
+          "entrenador": "Martin",
+          "raza": "Naga/Naga"
+        },
+        {
+          "boveda": "Vivaldi_Zuum-Arrowhead",
+          "nombre": "Vivaldi",
+          "entrenador": "Martin",
+          "raza": "Zuum/Arrowhead"
+        },
+        {
+          "boveda": "Gordito_Kato-Suezo",
+          "nombre": "Gordito",
+          "entrenador": "Giovanna",
+          "raza": "Kato/Suezo"
+        }
+      ],
+      "descalificados": [],
+      "etapas": []
+    }
+  ],
+  "campeones": []
+}
