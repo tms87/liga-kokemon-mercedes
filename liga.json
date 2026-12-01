@@ -38,7 +38,8 @@
     "MRDX.Custom.Leagues": {
       "Seed": 1490612314,
       "IncludeMoreMonsters": true,
-      "ExportOnSave": true
+      "ExportOnSave": true,
+      "AgeLimitBySubBreed": true
     },
     "MRDX.Custom.CalendarioKokemon": {
       "ShuffleSmall": true,
