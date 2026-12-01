@@ -25,17 +25,17 @@
     {
       "nombre": "Rookie Cup",
       "plantilla": 64,
-      "participantes": ["peor 1", "peor 3", "peor 8"]
+      "participantes": { "peores": 10 }
     },
     {
       "nombre": "Rookie Cup",
       "plantilla": 64,
-      "participantes": ["peor 2", "peor 4", "peor 9"]
+      "participantes": { "peores": 10 }
     },
     {
       "nombre": "Rookie Cup",
       "plantilla": 64,
-      "participantes": ["peor 5", "peor 6", "peor 7"]
+      "participantes": { "peores": 10 }
     },
     {
       "nombre": "Quebracho Cup",
@@ -324,14 +324,14 @@
       "banner": "imagenes/champions_cup_e.png",
       "premios": [1500, 750, 375],
       "bonus": [
-        ["Pure Silver", "Bay Shrimp", "Star Prune", "Incense", "Fun Can", "Smoked Snake", "Apple Cake", "Crab's Claw", "Sculpture"],
+        ["Pure Silver", "Bay Shrimp", "Star Prune", "Incense", "Smoked Snake", "Apple Cake", "Crab's Claw", "Sculpture"],
         [
           42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57,
           146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161,
           162, 163, 164, 165, 166, 167
         ]
       ],
-      "participantes": ["Junomoule", "Angie", "Mocho"]
+      "participantes": ["Scary (1005)_Naga-Naga", "Ojo (1005)_Suezo-Plant", "Manaos (1005)_Zuum-Jell"]
     }
   ],
   "cantidades": {
