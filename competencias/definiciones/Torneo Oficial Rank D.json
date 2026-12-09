@@ -115,9 +115,23 @@
           "raza": "Ape/Gali",
           "motivo": "viene de un exportado de 1010, no de 1015; tiene 1a 7m, más que el tope oficial del rango D para su especie (1a 5m)",
           "excepcion": "en 1010 la edad habilitada para la D era de 1a 9m"
+        },
+        {
+          "boveda": "Caprice (1015)_Tiger-Pixie",
+          "nombre": "Caprice",
+          "entrenador": "Martin",
+          "raza": "Tiger/Pixie"
         }
       ],
-      "descalificados": [],
+      "descalificados": [
+        {
+          "boveda": "Scary (1015)_Naga-Naga",
+          "nombre": "Scary",
+          "entrenador": "Martin",
+          "raza": "Naga/Naga",
+          "motivo": "tiene 1a 2m, más que el tope oficial del rango D para su especie (1a 1m)"
+        }
+      ],
       "etapas": []
     }
   ],
