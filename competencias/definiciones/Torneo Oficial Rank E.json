@@ -25,6 +25,7 @@
       "rondas": 0,
       "clasifican": 1,
       "cuadro": 16,
+      "plazasPreliminar": 1,
       "puntosVictoria": 3,
       "puntosEmpate": 2,
       "puntosDerrota": 1,
@@ -42,6 +43,7 @@
       "rondas": 0,
       "clasifican": 1,
       "cuadro": 16,
+      "plazasPreliminar": 1,
       "puntosVictoria": 3,
       "puntosEmpate": 1,
       "puntosDerrota": 0,
@@ -61,7 +63,7 @@
     {
       "anio": 1005,
       "ranura": 8,
-      "estado": "enCurso",
+      "estado": "terminada",
       "participantes": [
         {
           "boveda": "Carucha_Arrowhead-Ape",
@@ -361,9 +363,15 @@
               }
             ]
           ],
-          "terminada": false
+          "clasificados": [
+            "Scary_Naga-Naga",
+            "Ojo_Suezo-Plant"
+          ],
+          "terminada": true
         }
-      ]
+      ],
+      "campeon": "Scary_Naga-Naga",
+      "subcampeon": "Ojo_Suezo-Plant"
     },
     {
       "anio": 1010,
@@ -373,5 +381,17 @@
       "etapas": []
     }
   ],
-  "campeones": []
+  "campeones": [
+    {
+      "anio": 1005,
+      "boveda": "Scary_Naga-Naga",
+      "nombre": "Scary",
+      "entrenador": "Martin",
+      "subcampeon": {
+        "boveda": "Ojo_Suezo-Plant",
+        "nombre": "Ojo",
+        "entrenador": "Gero"
+      }
+    }
+  ]
 }
