@@ -33,8 +33,7 @@
       "orden": {
         "tipo": "entrenador",
         "descendente": true
-      },
-      "PorPuntos": true
+      }
     },
     {
       "tipo": "eliminatoria",
@@ -51,8 +50,7 @@
       "orden": {
         "tipo": "clasificacion",
         "descendente": true
-      },
-      "PorPuntos": false
+      }
     }
   ],
   "puntos": {
@@ -63,7 +61,7 @@
     {
       "anio": 1005,
       "ranura": 8,
-      "estado": "inscripcion",
+      "estado": "enCurso",
       "participantes": [
         {
           "boveda": "Carucha_Arrowhead-Ape",
@@ -127,7 +125,245 @@
         }
       ],
       "descalificados": [],
-      "etapas": []
+      "etapas": [
+        {
+          "grupos": [
+            [
+              "Gordito_Kato-Suezo",
+              "Deed_Tiger-Pixie",
+              "Nagazakiii_Naga-Suezo",
+              "Ojo_Suezo-Plant",
+              "Vivaldi_Zuum-Arrowhead"
+            ],
+            [
+              "Hermoso_Zuum-Plant",
+              "Scary_Naga-Naga",
+              "Carucha_Arrowhead-Ape",
+              "Florero_Plant-Gali",
+              "Manaos_Zuum-Jell"
+            ]
+          ],
+          "rondas": [
+            [
+              {
+                "grupo": 0,
+                "a": "Deed_Tiger-Pixie",
+                "b": "Vivaldi_Zuum-Arrowhead",
+                "ganador": "a",
+                "ko": false,
+                "vidaA": 29,
+                "vidaB": 21
+              },
+              {
+                "grupo": 0,
+                "a": "Nagazakiii_Naga-Suezo",
+                "b": "Ojo_Suezo-Plant",
+                "ganador": "b",
+                "ko": true,
+                "vidaA": 0,
+                "vidaB": 50
+              },
+              {
+                "grupo": 1,
+                "a": "Scary_Naga-Naga",
+                "b": "Manaos_Zuum-Jell",
+                "ganador": "a",
+                "ko": true,
+                "vidaA": 50,
+                "vidaB": 0
+              },
+              {
+                "grupo": 1,
+                "a": "Carucha_Arrowhead-Ape",
+                "b": "Florero_Plant-Gali",
+                "ganador": "a",
+                "ko": false,
+                "vidaA": 78,
+                "vidaB": 23
+              }
+            ],
+            [
+              {
+                "grupo": 0,
+                "a": "Vivaldi_Zuum-Arrowhead",
+                "b": "Gordito_Kato-Suezo",
+                "ganador": "a",
+                "ko": false,
+                "vidaA": 78,
+                "vidaB": 36
+              },
+              {
+                "grupo": 0,
+                "a": "Nagazakiii_Naga-Suezo",
+                "b": "Deed_Tiger-Pixie",
+                "ganador": "a",
+                "ko": true,
+                "vidaA": 30,
+                "vidaB": 0
+              },
+              {
+                "grupo": 1,
+                "a": "Manaos_Zuum-Jell",
+                "b": "Hermoso_Zuum-Plant",
+                "ganador": "a",
+                "ko": false,
+                "vidaA": 40,
+                "vidaB": 10
+              },
+              {
+                "grupo": 1,
+                "a": "Carucha_Arrowhead-Ape",
+                "b": "Scary_Naga-Naga",
+                "ganador": "b",
+                "ko": true,
+                "vidaA": 0,
+                "vidaB": 90
+              }
+            ],
+            [
+              {
+                "grupo": 0,
+                "a": "Gordito_Kato-Suezo",
+                "b": "Ojo_Suezo-Plant",
+                "ganador": "b",
+                "ko": true,
+                "vidaA": 0,
+                "vidaB": 100
+              },
+              {
+                "grupo": 0,
+                "a": "Vivaldi_Zuum-Arrowhead",
+                "b": "Nagazakiii_Naga-Suezo",
+                "ganador": "a",
+                "ko": true,
+                "vidaA": 3,
+                "vidaB": 0
+              },
+              {
+                "grupo": 1,
+                "a": "Hermoso_Zuum-Plant",
+                "b": "Florero_Plant-Gali",
+                "ganador": "a",
+                "ko": false,
+                "vidaA": 50,
+                "vidaB": 33
+              },
+              {
+                "grupo": 1,
+                "a": "Manaos_Zuum-Jell",
+                "b": "Carucha_Arrowhead-Ape",
+                "ganador": "a",
+                "ko": true,
+                "vidaA": 50,
+                "vidaB": 0
+              }
+            ],
+            [
+              {
+                "grupo": 0,
+                "a": "Nagazakiii_Naga-Suezo",
+                "b": "Gordito_Kato-Suezo",
+                "ganador": "a",
+                "ko": true,
+                "vidaA": 50,
+                "vidaB": 0
+              },
+              {
+                "grupo": 0,
+                "a": "Deed_Tiger-Pixie",
+                "b": "Ojo_Suezo-Plant",
+                "ganador": "b",
+                "ko": true,
+                "vidaA": 0,
+                "vidaB": 30
+              },
+              {
+                "grupo": 1,
+                "a": "Carucha_Arrowhead-Ape",
+                "b": "Hermoso_Zuum-Plant",
+                "ganador": "b",
+                "ko": false,
+                "vidaA": 30,
+                "vidaB": 40
+              },
+              {
+                "grupo": 1,
+                "a": "Scary_Naga-Naga",
+                "b": "Florero_Plant-Gali",
+                "ganador": "a",
+                "ko": true,
+                "vidaA": 95,
+                "vidaB": 0
+              }
+            ],
+            [
+              {
+                "grupo": 0,
+                "a": "Gordito_Kato-Suezo",
+                "b": "Deed_Tiger-Pixie",
+                "ganador": "b",
+                "ko": false,
+                "vidaA": 40,
+                "vidaB": 50
+              },
+              {
+                "grupo": 0,
+                "a": "Ojo_Suezo-Plant",
+                "b": "Vivaldi_Zuum-Arrowhead",
+                "ganador": "a",
+                "ko": false,
+                "vidaA": 20,
+                "vidaB": 3
+              },
+              {
+                "grupo": 1,
+                "a": "Hermoso_Zuum-Plant",
+                "b": "Scary_Naga-Naga",
+                "ganador": "b",
+                "ko": true,
+                "vidaA": 0,
+                "vidaB": 80
+              },
+              {
+                "grupo": 1,
+                "a": "Florero_Plant-Gali",
+                "b": "Manaos_Zuum-Jell",
+                "ganador": "b",
+                "ko": true,
+                "vidaA": 0,
+                "vidaB": 100
+              }
+            ]
+          ],
+          "clasificados": [
+            "Ojo_Suezo-Plant",
+            "Scary_Naga-Naga"
+          ],
+          "terminada": true
+        },
+        {
+          "grupos": [
+            [
+              "Ojo_Suezo-Plant",
+              "Scary_Naga-Naga"
+            ]
+          ],
+          "rondas": [
+            [
+              {
+                "grupo": 0,
+                "a": "Ojo_Suezo-Plant",
+                "b": "Scary_Naga-Naga",
+                "ganador": "b",
+                "ko": false,
+                "vidaA": 10,
+                "vidaB": 90
+              }
+            ]
+          ],
+          "terminada": false
+        }
+      ]
     },
     {
       "anio": 1010,
