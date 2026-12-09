@@ -1,0 +1,73 @@
+{
+  "formato": 1,
+  "nombre": "Torneo Oficial Rank D",
+  "rango": "D",
+  "requisitos": [
+    {
+      "tipo": "rango",
+      "op": "=",
+      "rango": "D"
+    },
+    {
+      "tipo": "edadOficial",
+      "rango": "D"
+    },
+    {
+      "tipo": "noCampeon"
+    }
+  ],
+  "exportadoDelAnio": true,
+  "maxParticipantes": 20,
+  "etapas": [
+    {
+      "tipo": "grupos",
+      "vueltas": 1,
+      "grupos": 2,
+      "rondas": 0,
+      "clasifican": 1,
+      "cuadro": 16,
+      "puntosVictoria": 3,
+      "puntosEmpate": 2,
+      "puntosDerrota": 1,
+      "puntosVictoriaKo": 4,
+      "puntosDerrotaKo": 0,
+      "orden": {
+        "tipo": "entrenador",
+        "descendente": true
+      },
+      "PorPuntos": true
+    },
+    {
+      "tipo": "eliminatoria",
+      "vueltas": 1,
+      "grupos": 2,
+      "rondas": 0,
+      "clasifican": 1,
+      "cuadro": 16,
+      "puntosVictoria": 3,
+      "puntosEmpate": 1,
+      "puntosDerrota": 0,
+      "puntosVictoriaKo": 3,
+      "puntosDerrotaKo": 0,
+      "orden": {
+        "tipo": "clasificacion",
+        "descendente": true
+      },
+      "PorPuntos": false
+    }
+  ],
+  "puntos": {
+    "campeon": 2,
+    "subcampeon": 1
+  },
+  "instancias": [
+    {
+      "anio": 1015,
+      "estado": "inscripcion",
+      "participantes": [],
+      "descalificados": [],
+      "etapas": []
+    }
+  ],
+  "campeones": []
+}

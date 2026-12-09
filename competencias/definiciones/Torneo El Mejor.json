@@ -1,0 +1,41 @@
+{
+  "formato": 1,
+  "nombre": "Torneo El Mejor",
+  "requisitos": [],
+  "exportadoDelAnio": true,
+  "maxParticipantes": 20,
+  "etapas": [
+    {
+      "tipo": "liga",
+      "vueltas": 1,
+      "grupos": 2,
+      "rondas": 0,
+      "clasifican": 1,
+      "cuadro": 16,
+      "puntosVictoria": 3,
+      "puntosEmpate": 2,
+      "puntosDerrota": 1,
+      "puntosVictoriaKo": 4,
+      "puntosDerrotaKo": 0,
+      "orden": {
+        "tipo": "aleatorio",
+        "descendente": true
+      },
+      "PorPuntos": true
+    }
+  ],
+  "puntos": {
+    "campeon": 1,
+    "subcampeon": 0
+  },
+  "instancias": [
+    {
+      "anio": 1010,
+      "estado": "inscripcion",
+      "participantes": [],
+      "descalificados": [],
+      "etapas": []
+    }
+  ],
+  "campeones": []
+}

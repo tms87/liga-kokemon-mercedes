@@ -1,0 +1,72 @@
+{
+  "formato": 1,
+  "nombre": "Copa Velocito",
+  "requisitos": [
+    {
+      "tipo": "statMasAlto",
+      "stat": "velocidad"
+    },
+    {
+      "tipo": "difStatResto",
+      "op": ">",
+      "stat": "velocidad",
+      "numero": 100
+    }
+  ],
+  "exportadoDelAnio": true,
+  "maxParticipantes": 20,
+  "etapas": [
+    {
+      "tipo": "preliminar",
+      "vueltas": 1,
+      "grupos": 2,
+      "rondas": 0,
+      "clasifican": 1,
+      "cuadro": 4,
+      "plazasPreliminar": 1,
+      "puntosVictoria": 3,
+      "puntosEmpate": 2,
+      "puntosDerrota": 1,
+      "puntosVictoriaKo": 4,
+      "puntosDerrotaKo": 0,
+      "orden": {
+        "tipo": "criterio",
+        "criterio": "difStatResto",
+        "descendente": true,
+        "stat": "velocidad"
+      }
+    },
+    {
+      "tipo": "eliminatoria",
+      "vueltas": 1,
+      "grupos": 2,
+      "rondas": 0,
+      "clasifican": 1,
+      "cuadro": 16,
+      "plazasPreliminar": 1,
+      "puntosVictoria": 3,
+      "puntosEmpate": 1,
+      "puntosDerrota": 0,
+      "puntosVictoriaKo": 3,
+      "puntosDerrotaKo": 0,
+      "orden": {
+        "tipo": "aleatorio",
+        "descendente": true
+      }
+    }
+  ],
+  "puntos": {
+    "campeon": 1,
+    "subcampeon": 0
+  },
+  "instancias": [
+    {
+      "anio": 1010,
+      "estado": "inscripcion",
+      "participantes": [],
+      "descalificados": [],
+      "etapas": []
+    }
+  ],
+  "campeones": []
+}

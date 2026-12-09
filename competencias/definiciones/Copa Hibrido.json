@@ -1,0 +1,70 @@
+{
+  "formato": 1,
+  "nombre": "Copa Hibrido",
+  "requisitos": [
+    {
+      "tipo": "difStats",
+      "op": "<",
+      "stat": "poder",
+      "stat2": "inteligencia",
+      "numero": 200
+    }
+  ],
+  "exportadoDelAnio": true,
+  "maxParticipantes": 20,
+  "etapas": [
+    {
+      "tipo": "preliminar",
+      "vueltas": 1,
+      "grupos": 2,
+      "rondas": 0,
+      "clasifican": 1,
+      "cuadro": 4,
+      "plazasPreliminar": 1,
+      "puntosVictoria": 3,
+      "puntosEmpate": 2,
+      "puntosDerrota": 1,
+      "puntosVictoriaKo": 4,
+      "puntosDerrotaKo": 0,
+      "orden": {
+        "tipo": "criterio",
+        "criterio": "difStats",
+        "descendente": false,
+        "stat": "poder",
+        "stat2": "inteligencia"
+      }
+    },
+    {
+      "tipo": "eliminatoria",
+      "vueltas": 1,
+      "grupos": 2,
+      "rondas": 0,
+      "clasifican": 1,
+      "cuadro": 16,
+      "plazasPreliminar": 1,
+      "puntosVictoria": 3,
+      "puntosEmpate": 1,
+      "puntosDerrota": 0,
+      "puntosVictoriaKo": 3,
+      "puntosDerrotaKo": 0,
+      "orden": {
+        "tipo": "aleatorio",
+        "descendente": true
+      }
+    }
+  ],
+  "puntos": {
+    "campeon": 1,
+    "subcampeon": 0
+  },
+  "instancias": [
+    {
+      "anio": 1010,
+      "estado": "inscripcion",
+      "participantes": [],
+      "descalificados": [],
+      "etapas": []
+    }
+  ],
+  "campeones": []
+}
