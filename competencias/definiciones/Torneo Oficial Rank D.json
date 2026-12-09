@@ -26,6 +26,7 @@
       "rondas": 0,
       "clasifican": 1,
       "cuadro": 16,
+      "plazasPreliminar": 1,
       "puntosVictoria": 3,
       "puntosEmpate": 2,
       "puntosDerrota": 1,
@@ -34,8 +35,7 @@
       "orden": {
         "tipo": "entrenador",
         "descendente": true
-      },
-      "PorPuntos": true
+      }
     },
     {
       "tipo": "eliminatoria",
@@ -44,6 +44,7 @@
       "rondas": 0,
       "clasifican": 1,
       "cuadro": 16,
+      "plazasPreliminar": 1,
       "puntosVictoria": 3,
       "puntosEmpate": 1,
       "puntosDerrota": 0,
@@ -52,8 +53,7 @@
       "orden": {
         "tipo": "clasificacion",
         "descendente": true
-      },
-      "PorPuntos": false
+      }
     }
   ],
   "puntos": {
@@ -63,8 +63,60 @@
   "instancias": [
     {
       "anio": 1015,
+      "ranura": 10,
       "estado": "inscripcion",
-      "participantes": [],
+      "participantes": [
+        {
+          "boveda": "Decent (1015)_Tiger-Golem",
+          "nombre": "Decent",
+          "entrenador": "Giovanna",
+          "raza": "Tiger/Golem"
+        },
+        {
+          "boveda": "Gordito (1015)_Kato-Suezo",
+          "nombre": "Gordito",
+          "entrenador": "Giovanna",
+          "raza": "Kato/Suezo"
+        },
+        {
+          "boveda": "Bigoton (1015)_Kato-Kato",
+          "nombre": "Bigoton",
+          "entrenador": "Pubee",
+          "raza": "Kato/Kato"
+        },
+        {
+          "boveda": "Henry (1015)_Suezo-Hopper",
+          "nombre": "Henry",
+          "entrenador": "Gero",
+          "raza": "Suezo/Hopper"
+        },
+        {
+          "boveda": "Hermoso (1015)_Zuum-Plant",
+          "nombre": "Hermoso",
+          "entrenador": "Gero",
+          "raza": "Zuum/Plant"
+        },
+        {
+          "boveda": "Manaos (1015)_Zuum-Jell",
+          "nombre": "Manaos",
+          "entrenador": "Gareth",
+          "raza": "Zuum/Jell"
+        },
+        {
+          "boveda": "Steve (1015)_Naga-Arrowhead",
+          "nombre": "Steve",
+          "entrenador": "Gareth",
+          "raza": "Naga/Arrowhead"
+        },
+        {
+          "boveda": "MASON_Ape-Gali 2",
+          "nombre": "MASON",
+          "entrenador": "Pubee",
+          "raza": "Ape/Gali",
+          "motivo": "viene de un exportado de 1010, no de 1015; tiene 1a 7m, más que el tope oficial del rango D para su especie (1a 5m)",
+          "excepcion": "en 1010 la edad habilitada para la D era de 1a 9m"
+        }
+      ],
       "descalificados": [],
       "etapas": []
     }

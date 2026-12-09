@@ -62,8 +62,28 @@
   "instancias": [
     {
       "anio": 1010,
+      "ranura": 12,
       "estado": "inscripcion",
-      "participantes": [],
+      "participantes": [
+        {
+          "boveda": "Gordito_Kato-Suezo 2",
+          "nombre": "Gordito",
+          "entrenador": "Giovanna",
+          "raza": "Kato/Suezo"
+        },
+        {
+          "boveda": "Julien_Hopper-Hopper 2",
+          "nombre": "Julien",
+          "entrenador": "Pubee",
+          "raza": "Hopper/Hopper"
+        },
+        {
+          "boveda": "Deed_Tiger-Pixie 2",
+          "nombre": "Deed",
+          "entrenador": "Gareth",
+          "raza": "Tiger/Pixie"
+        }
+      ],
       "descalificados": [],
       "etapas": []
     }

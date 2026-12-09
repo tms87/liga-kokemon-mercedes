@@ -12,6 +12,7 @@
       "rondas": 0,
       "clasifican": 1,
       "cuadro": 16,
+      "plazasPreliminar": 1,
       "puntosVictoria": 3,
       "puntosEmpate": 2,
       "puntosDerrota": 1,
@@ -20,8 +21,7 @@
       "orden": {
         "tipo": "aleatorio",
         "descendente": true
-      },
-      "PorPuntos": true
+      }
     }
   ],
   "puntos": {
@@ -31,8 +31,40 @@
   "instancias": [
     {
       "anio": 1010,
+      "ranura": 11,
       "estado": "inscripcion",
-      "participantes": [],
+      "participantes": [
+        {
+          "boveda": "Mia_Pixie-Worm",
+          "nombre": "Mia",
+          "entrenador": "Giovanna",
+          "raza": "Pixie/Worm"
+        },
+        {
+          "boveda": "Ciclope (1010)_Suezo-Hare",
+          "nombre": "Ciclope",
+          "entrenador": "Gero",
+          "raza": "Suezo/Hare"
+        },
+        {
+          "boveda": "Deed_Tiger-Pixie 2",
+          "nombre": "Deed",
+          "entrenador": "Gareth",
+          "raza": "Tiger/Pixie"
+        },
+        {
+          "boveda": "LolaBunny_Pixie-Hare",
+          "nombre": "LolaBunny",
+          "entrenador": "Pubee",
+          "raza": "Pixie/Hare"
+        },
+        {
+          "boveda": "Vivaldi (1010)_Zuum-Arrowhead",
+          "nombre": "Vivaldi",
+          "entrenador": "Martin",
+          "raza": "Zuum/Arrowhead"
+        }
+      ],
       "descalificados": [],
       "etapas": []
     }

@@ -1,0 +1,36 @@
+{
+  "nombre": "Torneo Oficial Rank E 1010",
+  "grabacion": 1,
+  "entrenador": "Kokemon",
+  "rango": "E",
+  "reglas": "Rango igual a E\nEdad dentro del tope oficial del rango E de su especie\nNo haber ganado antes esta competencia",
+  "participantes": [
+    {
+      "boveda": "Nagazakiii_Naga-Suezo 2"
+    },
+    {
+      "boveda": "Mogolica (1010)_ColorPandora-Henger"
+    },
+    {
+      "boveda": "Falopaa (1010)_Suezo-Monol"
+    },
+    {
+      "boveda": "Gordito_Kato-Suezo 2"
+    },
+    {
+      "boveda": "Verga_Gaboo-Pixie"
+    },
+    {
+      "boveda": "Manaos_Zuum-Jell 2"
+    },
+    {
+      "boveda": "Samuel_Monol-Henger"
+    },
+    {
+      "boveda": "Caprice (1010)_Tiger-Pixie"
+    },
+    {
+      "boveda": "Joe (1010)_Tiger-Henger"
+    }
+  ]
+}

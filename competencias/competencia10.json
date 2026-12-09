@@ -1,0 +1,33 @@
+{
+  "nombre": "Torneo Oficial Rank D 1015",
+  "grabacion": 1,
+  "entrenador": "Kokemon",
+  "rango": "D",
+  "reglas": "Rango igual a D\nEdad dentro del tope oficial del rango D de su especie\nNo haber ganado antes esta competencia",
+  "participantes": [
+    {
+      "boveda": "Decent (1015)_Tiger-Golem"
+    },
+    {
+      "boveda": "Gordito (1015)_Kato-Suezo"
+    },
+    {
+      "boveda": "Bigoton (1015)_Kato-Kato"
+    },
+    {
+      "boveda": "Henry (1015)_Suezo-Hopper"
+    },
+    {
+      "boveda": "Hermoso (1015)_Zuum-Plant"
+    },
+    {
+      "boveda": "Manaos (1015)_Zuum-Jell"
+    },
+    {
+      "boveda": "Steve (1015)_Naga-Arrowhead"
+    },
+    {
+      "boveda": "MASON_Ape-Gali 2"
+    }
+  ]
+}

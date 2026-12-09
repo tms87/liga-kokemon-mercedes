@@ -60,9 +60,45 @@
   "instancias": [
     {
       "anio": 1010,
+      "ranura": 13,
       "estado": "inscripcion",
-      "participantes": [],
-      "descalificados": [],
+      "participantes": [
+        {
+          "boveda": "Henry (1010)_Suezo-Hopper",
+          "nombre": "Henry",
+          "entrenador": "Gero",
+          "raza": "Suezo/Hopper"
+        },
+        {
+          "boveda": "Deed_Tiger-Pixie 2",
+          "nombre": "Deed",
+          "entrenador": "Gareth",
+          "raza": "Tiger/Pixie"
+        }
+      ],
+      "descalificados": [
+        {
+          "boveda": "Gaturro (1010)_Kato-Golem",
+          "nombre": "Gaturro",
+          "entrenador": "Gero",
+          "raza": "Kato/Golem",
+          "motivo": "la diferencia entre Poder y Inteligencia es 631 (pide menor a 200)"
+        },
+        {
+          "boveda": "Ciclope (1010)_Suezo-Hare",
+          "nombre": "Ciclope",
+          "entrenador": "Gero",
+          "raza": "Suezo/Hare",
+          "motivo": "la diferencia entre Poder y Inteligencia es 253 (pide menor a 200)"
+        },
+        {
+          "boveda": "LolaBunny_Pixie-Hare",
+          "nombre": "LolaBunny",
+          "entrenador": "Pubee",
+          "raza": "Pixie/Hare",
+          "motivo": "la diferencia entre Poder y Inteligencia es 207 (pide menor a 200)"
+        }
+      ],
       "etapas": []
     }
   ],

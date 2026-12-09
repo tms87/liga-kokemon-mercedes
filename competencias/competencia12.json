@@ -1,0 +1,17 @@
+{
+  "nombre": "Copa Velocito 1010",
+  "grabacion": 1,
+  "entrenador": "Kokemon",
+  "reglas": "Velocidad es su stat más alto\nVelocidad menos cada otro stat: mayor a 100",
+  "participantes": [
+    {
+      "boveda": "Gordito_Kato-Suezo 2"
+    },
+    {
+      "boveda": "Julien_Hopper-Hopper 2"
+    },
+    {
+      "boveda": "Deed_Tiger-Pixie 2"
+    }
+  ]
+}

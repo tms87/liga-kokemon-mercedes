@@ -375,9 +375,75 @@
     },
     {
       "anio": 1010,
+      "ranura": 9,
       "estado": "inscripcion",
-      "participantes": [],
-      "descalificados": [],
+      "participantes": [
+        {
+          "boveda": "Nagazakiii_Naga-Suezo 2",
+          "nombre": "Nagazakiii",
+          "entrenador": "Pubee",
+          "raza": "Naga/Suezo"
+        },
+        {
+          "boveda": "Mogolica (1010)_ColorPandora-Henger",
+          "nombre": "Mogolica",
+          "entrenador": "Gero",
+          "raza": "ColorPandora/Henger"
+        },
+        {
+          "boveda": "Falopaa (1010)_Suezo-Monol",
+          "nombre": "Falopaa",
+          "entrenador": "Gero",
+          "raza": "Suezo/Monol"
+        },
+        {
+          "boveda": "Gordito_Kato-Suezo 2",
+          "nombre": "Gordito",
+          "entrenador": "Giovanna",
+          "raza": "Kato/Suezo"
+        },
+        {
+          "boveda": "Verga_Gaboo-Pixie",
+          "nombre": "Verga",
+          "entrenador": "Giovanna",
+          "raza": "Gaboo/Pixie",
+          "motivo": "tiene 1a 0m, más que el tope oficial del rango E para su especie (0a 11m)",
+          "excepcion": "la edad de la main esta ok, es anterior a 1010"
+        },
+        {
+          "boveda": "Manaos_Zuum-Jell 2",
+          "nombre": "Manaos",
+          "entrenador": "Gareth",
+          "raza": "Zuum/Jell"
+        },
+        {
+          "boveda": "Samuel_Monol-Henger",
+          "nombre": "Samuel",
+          "entrenador": "Gareth",
+          "raza": "Monol/Henger"
+        },
+        {
+          "boveda": "Caprice (1010)_Tiger-Pixie",
+          "nombre": "Caprice",
+          "entrenador": "Martin",
+          "raza": "Tiger/Pixie"
+        },
+        {
+          "boveda": "Joe (1010)_Tiger-Henger",
+          "nombre": "Joe",
+          "entrenador": "Martin",
+          "raza": "Tiger/Henger"
+        }
+      ],
+      "descalificados": [
+        {
+          "boveda": "CasiPoronga_Jell-Ghost 2",
+          "nombre": "CasiPoronga",
+          "entrenador": "Gareth",
+          "raza": "Jell/Ghost",
+          "motivo": "tiene 1a 0m, más que el tope oficial del rango E para su especie (0a 11m)"
+        }
+      ],
       "etapas": []
     }
   ],
